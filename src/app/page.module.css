@@ -1669,31 +1669,49 @@
 		border-radius: 0;
 	}
 
+	/* Same look as the project pages: left-aligned on the page edge, with the
+	   title tucked close under the video */
+	/* Centred block whose width is set by the title, so the button pair
+	   below spans exactly the same width as the title */
 	.heroContent {
-		padding: 24px 5vw 28px;
+		display: grid;
+		grid-template-columns: minmax(0, max-content);
+		justify-content: center;
+		padding: 20px 5vw 24px;
 		gap: 16px;
+		text-align: center;
+	}
+
+	/* Thin divider under the hero, inset to the page edges like the project
+	   pages' line */
+	.hero::after {
+		content: "";
+		display: block;
+		margin: 0 5vw;
+		border-top: 1px solid rgba(255, 255, 255, 0.14);
 	}
 
 	.heroContent .heroTitle {
 		font-family: var(--font-display, "Bebas Neue", sans-serif);
-		font-size: clamp(36px, 10vw, 44px);
+		font-size: clamp(32px, 9vw, 40px);
 		font-weight: 400;
-		letter-spacing: 0.025em;
-		line-height: 1.04;
+		letter-spacing: 0.03em;
+		line-height: 1;
 		max-width: none;
 		width: 100%;
 		text-align: center;
 	}
 
+	/* Buttons split the title's width as an even pair */
 	.heroActions {
 		flex-wrap: nowrap;
 		width: 100%;
-		max-width: 280px;
+		max-width: none;
 	}
 
 	.heroContent .heroActions {
 		display: flex;
-		justify-content: center;
+		justify-content: flex-start;
 		gap: 10px;
 	}
 
@@ -1703,8 +1721,9 @@
 		align-items: center;
 		justify-content: center;
 		min-width: 0;
-		padding: 10px 12px;
-		font-size: clamp(10px, 1.4vw, 10.5px);
+		flex: 1 1 0;
+		padding: 12px;
+		font-size: 11px;
 		letter-spacing: 0.055em;
 		box-shadow: none;
 		text-align: center;
@@ -1722,7 +1741,7 @@
 
 	/* Same 5vw gutter as the section headings below */
 	.introSection {
-		padding: 40px 5vw;
+		padding: 28px 5vw 40px;
 		border-top: none;
 	}
 
