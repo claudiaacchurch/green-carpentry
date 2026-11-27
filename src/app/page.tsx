@@ -19,73 +19,73 @@ import styles from "./page.module.css";
 const team = [
 	{
 		name: "Ross",
-		role: "Managing Director & Contracts Manager",
-		image: "/media/team/ross-new.jpg",
+		role: "Managing Director\nProject Manager",
+		image: "/media/team/ross-headshot.jpg",
 	},
 	{
 		name: "Liam",
-		role: "Site Manager",
-		image: "/media/team/liam.jpg",
+		role: "Site Manager\nForeman",
+		image: "/media/team/liam-headshot.jpg",
 	},
 	{
 		name: "Luigi",
-		role: "Carpenter",
-		image: "/media/team/luigi.jpg",
+		role: "Foreman\nCarpenter",
+		image: "/media/team/luigi-headshot.jpg",
 	},
 	{
 		name: "Tony",
-		role: "Carpenter",
-		image: "/media/team/tony.jpg",
+		role: "Head Carpenter",
+		image: "/media/team/tony-headshot.jpg",
 	},
 	{
 		name: "John",
 		role: "Carpenter",
-		image: "/media/team/john.jpg",
+		image: "/media/team/john-headshot.jpg",
 	},
 	{
 		name: "Alfie",
 		role: "Carpenter",
-		image: "/media/team/alfie.jpg",
+		image: "/media/team/alfie-headshot.jpg",
 	},
 	{
 		name: "Charlie",
-		role: "Apprentice",
-		image: "/media/team/charlie.jpg",
+		role: "Apprentice\nCarpenter",
+		image: "/media/team/charlie-headshot.jpg",
 	},
 	{
 		name: "Tyler",
-		role: "Plasterer",
-		image: "/media/team/tyler-avatar.jpg",
+		role: "Plasterer\nRenderer",
+		image: "/media/team/tyler-team.jpg",
 	},
 	{
 		name: "Joe",
 		role: "Bricklayer",
-		image: "/media/team/joey.jpg",
+		image: "/media/team/joey-headshot.jpg",
 	},
 	{
 		name: "Dan",
 		role: "Stonemason",
-		image: "/media/team/dan.jpg",
+		image: "/media/team/dan-headshot.jpg",
 	},
 	{
 		name: "Burt",
 		role: "Groundworker",
-		image: "/media/team/bert.jpg",
+		image: "/media/team/bert-headshot.jpg",
 	},
 	{
 		name: "Scott",
 		role: "Skilled Labourer",
-		image: "/media/team/scott.jpg",
+		image: "/media/team/scott-headshot.jpg",
 	},
 	{
 		name: "Keith",
 		role: "Architectural Designer",
-		image: "/media/team/keith-portrait.jpg",
+		image: "/media/team/keith-headshot.jpg",
 	},
 	{
 		name: "Fran",
-		role: "Technologist",
-		image: "/media/team/fran-new.jpg",
+		role: "Architectural\nTechnologist",
+		image: "/media/team/fran-headshot.jpg",
 	},
 ];
 
@@ -252,7 +252,7 @@ export default async function Home() {
 									<div className={styles.teamAvatar}>
 										<FadeImage
 											src={member.image}
-											alt={`${member.name}, ${member.role} at Green Carpentry`}
+											alt={`${member.name}, ${member.role.replace("\n", ", ")} at Green Carpentry`}
 											width={100}
 											height={100}
 											className={styles.teamAvatarImage}
@@ -293,7 +293,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/tekkwise.png"
+										src="/media/partnerlogos/tekkwise.jpg"
 										alt="TeKKWise logo"
 										width={70}
 										height={70}
@@ -305,7 +305,7 @@ export default async function Home() {
 									className={`${styles.partnerBarItem} ${styles.partnerBarItemL}`}
 								>
 									<FadeImage
-										src="/media/partnerlogos/placeholder-l.png"
+										src="/media/partnerlogos/placeholder-l.jpg"
 										alt="L"
 										width={70}
 										height={70}
@@ -319,7 +319,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/nigel-salter-joinery.png"
+										src="/media/partnerlogos/nigel-salter-joinery.jpg"
 										alt="Nigel Salter Joinery logo"
 										width={150}
 										height={50}
@@ -333,7 +333,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/clear-view-windows.png"
+										src="/media/partnerlogos/clear-view-windows.jpg"
 										alt="Clear View Windows logo"
 										width={150}
 										height={50}
@@ -347,7 +347,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/nethercott-drones.png"
+										src="/media/partnerlogos/nethercott-drones.jpg"
 										alt="Nethercott Drones logo"
 										width={70}
 										height={70}
@@ -361,7 +361,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/thomas-fascades.png"
+										src="/media/partnerlogos/thomas-fascades.jpg"
 										alt="Thomas Facades logo"
 										width={60}
 										height={60}
@@ -375,7 +375,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/ironwork.png"
+										src="/media/partnerlogos/ironwork.jpg"
 										alt="Ironwork Ltd logo"
 										width={150}
 										height={50}
@@ -389,7 +389,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/jack-lewis-electrics.png"
+										src="/media/partnerlogos/jack-lewis-electrics.jpg"
 										alt="Jack Lewis Electrics logo"
 										width={60}
 										height={60}
@@ -403,7 +403,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/lightwork-solar.png"
+										src="/media/partnerlogos/lightwork-solar.jpg"
 										alt="Lightwork Solar Solutions logo"
 										width={60}
 										height={60}
@@ -417,7 +417,7 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/alfa-resin-wide.png"
+										src="/media/partnerlogos/alfa-resin-wide.jpg"
 										alt="Alfa Resins logo"
 										width={60}
 										height={60}
@@ -431,13 +431,27 @@ export default async function Home() {
 									rel="noopener noreferrer"
 								>
 									<FadeImage
-										src="/media/partnerlogos/t-harris-plumbing.png"
+										src="/media/partnerlogos/t-harris-plumbing.jpg"
 										alt="T Harris Plumbing & Heating logo"
 										width={150}
 										height={50}
 										style={{ objectFit: "contain" }}
 									/>
 								</a>
+							<a
+								href="https://www.facebook.com/p/Taunton-Carpets-Beds-100057073675110/"
+								className={`${styles.partnerBarItem} ${styles.partnerBarItemWide} ${styles.partnerBarItemTaunton}`}
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								<FadeImage
+									src="/media/partnerlogos/taunton-carpets.jpg"
+									alt="Taunton Carpets & Beds logo"
+									width={150}
+									height={50}
+									style={{ objectFit: "contain" }}
+								/>
+							</a>
 							</div>
 						</div>
 					</section>

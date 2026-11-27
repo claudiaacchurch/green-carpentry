@@ -21,22 +21,22 @@ export const metadata: Metadata = {
 
 const accreditations = [
 	{
-		src: "/media/partnerlogos/city-guilds.png",
+		src: "/media/partnerlogos/city-guilds.jpg",
 		alt: "City & Guilds logo",
 		href: "https://www.cityandguilds.com/",
 	},
 	{
-		src: "/media/partnerlogos/citb.png",
+		src: "/media/partnerlogos/citb.jpg",
 		alt: "CITB logo",
 		href: "https://www.citb.co.uk/",
 	},
 	{
-		src: "/media/partnerlogos/cscs.png",
+		src: "/media/partnerlogos/cscs.jpg",
 		alt: "CSCS logo",
 		href: "https://www.cscs.uk.com/",
 	},
 	{
-		src: "/media/partnerlogos/ciat.png",
+		src: "/media/partnerlogos/ciat.jpg",
 		alt: "CIAT logo",
 		href: "https://architecturaltechnology.com/",
 	},

@@ -15,6 +15,25 @@ export interface Project {
 
 export const projects: Project[] = [
 	{
+		slug: "house-renovation-bower",
+		title: "Extension & House Renovation",
+		meta: "Bower",
+		location: "Bower",
+		year: "2025-2026",
+		description: [
+			"This project included a substantial rear extension, garage conversion, and full ground-floor refurbishment, significantly increasing the property’s usable living space.",
+			"Major structural works were undertaken, including the installation of large steel beams to create a modern open-plan layout. The kitchen was relocated into the new extension, while the downstairs WC was repositioned to improve the flow of the ground floor.",
+			"New rear windows, a roof lantern, and large bifold doors were installed to maximise natural light and create a strong connection to the garden.",
+			"To the front of the property, a new porch enhanced both the entrance and hallway, while externally, the garden was fully cleared and landscaped to complement the newly transformed home.",
+			"The result is a bright, contemporary living space that offers improved functionality and a more open feel throughout.",
+		],
+		image: "/media/projects/house-renovation-bower.jpg",
+		imageAlt:
+			"Brick semi-detached house during renovation, with a new porch frame and Green Carpentry vans parked outside",
+		buildVideoEmbed:
+		"https://iframe.mediadelivery.net/embed/610237/ce0c9157-b5d9-41c5-8bf8-81aa0328a119?autoplay=true&loop=true&muted=true&preload=true&background=true",
+	},
+	{
 		slug: "double-house-extension-woolavington",
 		title: "Double House Extension",
 		meta: "Woolavington",
@@ -75,7 +94,7 @@ export const projects: Project[] = [
 	},
 	{
 		slug: "full-house-renovation-glastonbury",
-		title: "Full House Renovation",
+		title: "House Renovation",
 		meta: "Glastonbury",
 		location: "Glastonbury",
 		year: "2026",
@@ -96,7 +115,7 @@ export const projects: Project[] = [
 	},
 	{
 		slug: "downstairs-renovation-galmington",
-		title: "Downstairs Renovation",
+		title: "Ground Floor Renovation",
 		meta: "Galmington",
 		location: "Galmington",
 		year: "2026",
@@ -117,7 +136,7 @@ export const projects: Project[] = [
 export const ongoingProjects: Project[] = [
 	{
 		slug: "house-extension-calcott",
-		title: "Garage Conversion / House Extension",
+		title: "Extension & Garage Conversion",
 		meta: "Calcott",
 		location: "Calcott",
 		year: "2026",
@@ -135,7 +154,7 @@ export const ongoingProjects: Project[] = [
 	},
 	{
 		slug: "farmhouse-renovation-aisholt",
-		title: "Farmhouse and Triple Barn Renovation",
+		title: "Farmhouse & Triple Barn Conversion",
 		meta: "Aisholt",
 		location: "Aisholt",
 		year: "2023-2026",
@@ -153,27 +172,8 @@ export const ongoingProjects: Project[] = [
 			"https://iframe.mediadelivery.net/embed/610237/d366cfc2-cfe4-493b-a587-ea690bcb9efe?autoplay=true&loop=true&muted=true&preload=true&background=true",
 	},
 	{
-		slug: "house-renovation-bower",
-		title: "House Renovation and Extension",
-		meta: "Bower",
-		location: "Bower",
-		year: "2025-2026",
-		description: [
-			"This project included a substantial rear extension, garage conversion, and full ground-floor refurbishment, significantly increasing the property’s usable living space.",
-			"Major structural works were undertaken, including the installation of large steel beams to create a modern open-plan layout. The kitchen was relocated into the new extension, while the downstairs WC was repositioned to improve the flow of the ground floor.",
-			"New rear windows, a roof lantern, and large bifold doors were installed to maximise natural light and create a strong connection to the garden.",
-			"To the front of the property, a new porch enhanced both the entrance and hallway, while externally, the garden was fully cleared and landscaped to complement the newly transformed home.",
-			"The result is a bright, contemporary living space that offers improved functionality and a more open feel throughout.",
-		],
-		image: "/media/projects/house-renovation-taunton.jpg",
-		imageAlt:
-			"Brick semi-detached house during renovation, with a new porch frame and Green Carpentry vans parked outside",
-		buildVideoEmbed:
-			"https://iframe.mediadelivery.net/embed/610237/b849c472-9446-4903-9dcd-3523438324bb?autoplay=true&loop=true&muted=true&preload=true&background=true",
-	},
-	{
 		slug: "house-extension-puriton",
-		title: "House Extension",
+		title: "Wrap Around Extension & House Renovation",
 		meta: "Puriton",
 		location: "Puriton",
 		year: "2025-2026",
@@ -193,7 +193,7 @@ export const ongoingProjects: Project[] = [
 	},
 	{
 		slug: "seafront-extension-burnham",
-		title: "Seafront Extension & Ground Floor Renovation",
+		title: "Extension & Ground Floor Renovation",
 		meta: "Burnham-on-Sea",
 		location: "Burnham-on-Sea",
 		year: "2026",

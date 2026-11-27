@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import LoftEnquiryForm from "@/components/LoftEnquiryForm";
 import SmoothAnchor from "@/components/SmoothAnchor";
 import ContactDetails from "@/components/ContactDetails";
-import { getProject } from "@/lib/projects";
 import { EMAIL, SITE_URL } from "@/lib/constants";
 import homeStyles from "@/app/page.module.css";
 import styles from "./page.module.css";
@@ -16,10 +15,7 @@ const TITLE = "Loft Conversions Somerset | Green Carpentry";
 const DESCRIPTION =
 	"Create more space with a loft conversion in Somerset. Puriton-based Green Carpentry manages design through to completion. Request your free quote.";
 
-const merridge = getProject("loft-conversion-merridge");
 const MERRIDGE_PATH = "/projects/loft-conversion-merridge";
-const MERRIDGE_IMAGE =
-	merridge?.image ?? "/media/projects/loft-conversion-north-somerset.jpg";
 
 export const metadata: Metadata = {
 	title: { absolute: TITLE },
@@ -31,7 +27,7 @@ export const metadata: Metadata = {
 		url: PATH,
 		images: [
 			{
-				url: "/media/og/loft-conversion-north-somerset.jpg",
+				url: "/media/og/loft-conversion-merridge-aerial.jpg",
 				width: 1200,
 				height: 630,
 				alt: "Completed loft conversion in Merridge, Somerset",
@@ -144,11 +140,12 @@ export default function LoftConversionsPage() {
 				{/* Hero */}
 				<section className={styles.hero}>
 					<Image
-						src={MERRIDGE_IMAGE}
-						alt={merridge?.imageAlt ?? "Completed loft conversion in Merridge, Somerset"}
+						src="/media/projects/loft-conversion-merridge-aerial.jpg"
+						alt="Aerial view of the completed Merridge loft conversion: a new upper storey with cream cladding and a glass-balustraded balcony, set among fields and wooded hills in the Quantock Hills"
 						fill
 						priority
 						fetchPriority="high"
+						quality={88}
 						sizes="100vw"
 						className={styles.heroImage}
 					/>
@@ -292,8 +289,8 @@ export default function LoftConversionsPage() {
 					<div className={styles.caseStudy}>
 						<figure className={styles.photo}>
 							<Image
-								src="/media/projects/loft-front.jpg"
-								alt="Front of the completed Merridge loft conversion: a new upper storey with beige cladding and large glass sliding doors opening onto a balcony with a glass balustrade and an external staircase"
+								src="/media/projects/loft-conversion-merridge-front.jpg"
+								alt="Front of the completed Merridge loft conversion: a new upper storey with cream cladding and large glass sliding doors opening onto a balcony with a glass balustrade and an external staircase, beside fields"
 								fill
 								sizes="(max-width: 954px) 100vw, 55vw"
 							/>

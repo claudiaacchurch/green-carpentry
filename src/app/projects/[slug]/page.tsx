@@ -71,16 +71,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               videoClassName={styles.heroVideo}
             />
           </div>
-          <div className={styles.heroOverlay} />
-          <div className={styles.heroContent}>
-            <span className={styles.heroEyebrow}>
-              {isOngoing ? "Ongoing project" : "Completed project"}
-            </span>
-            <h1 className={styles.heroTitle}>{project.title}</h1>
-          </div>
         </section>
 
+        {/* Title sits under the video so the footage stays clear and bright */}
         <div className={styles.backTop}>
+          <span className={styles.heroEyebrow}>
+            {isOngoing ? "Ongoing project" : "Completed project"}
+          </span>
+          <h1 className={styles.heroTitle}>{project.title}</h1>
           <Link
             href={isOngoing ? "/#ongoingProjects" : "/#projects"}
             className={styles.backLink}
