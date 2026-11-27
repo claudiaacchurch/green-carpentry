@@ -1682,14 +1682,6 @@
 		text-align: center;
 	}
 
-	/* Thin divider under the hero, inset to the page edges like the project
-	   pages' line */
-	.hero::after {
-		content: "";
-		display: block;
-		margin: 0 5vw;
-		border-top: 1px solid rgba(255, 255, 255, 0.14);
-	}
 
 	.heroContent .heroTitle {
 		font-family: var(--font-display, "Bebas Neue", sans-serif);
@@ -1740,9 +1732,9 @@
 	}
 
 	/* Same 5vw gutter as the section headings below */
+	/* Keeps the standard section divider line, same as every other section */
 	.introSection {
 		padding: 28px 5vw 40px;
-		border-top: none;
 	}
 
 	.introCols {
