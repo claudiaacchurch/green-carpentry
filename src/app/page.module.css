@@ -1714,8 +1714,9 @@
 		justify-content: center;
 		min-width: 0;
 		flex: 1 1 0;
-		padding: 12px;
-		font-size: 11px;
+		/* Same padding and text size as the loft page's hero button */
+		padding: 10px 12px;
+		font-size: clamp(10px, 1.4vw, 10.5px);
 		letter-spacing: 0.055em;
 		box-shadow: none;
 		text-align: center;

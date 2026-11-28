@@ -20,6 +20,11 @@
   overflow: hidden;
 }
 
+.heroMedia {
+  position: absolute;
+  inset: 0;
+}
+
 .heroImage {
   object-fit: cover;
   object-position: center 40%;
@@ -439,31 +444,61 @@
     padding: 40px 5vw;
   }
 
+  /* Like the project pages: widescreen photo with the text underneath */
   .hero {
-    height: min(68svh, 560px);
-    min-height: 400px;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
   }
 
-  /* Same text sizing and position as the project page heroes */
+  .heroMedia {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+  }
+
+  .heroOverlay {
+    display: none;
+  }
+
   .heroContent {
-    left: 5vw;
-    right: 5vw;
-    bottom: 28px;
-    gap: 16px;
+    position: static;
+    padding: 20px 4vw 28px;
+    gap: 14px;
+  }
+
+  /* Same size as the project page titles. Slightly tighter letter spacing
+     and side padding let it sit on one line; on very small phones it splits
+     evenly onto two instead */
+  /* Standard section divider between the hero and the intro */
+  .intro {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
   }
 
   .heroTitle {
-    font-size: clamp(36px, 10vw, 44px);
-    line-height: 1.04;
+    font-size: clamp(32px, 9vw, 40px);
+    line-height: 1;
+    letter-spacing: 0.005em;
+    text-wrap: balance;
+    text-shadow: none;
   }
 
+  /* A supporting sentence, not a label: normal case like the section
+     subtitles elsewhere on the site */
   .heroEyebrow {
-    font-size: 10px;
-    margin-top: -8px;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    margin-top: -6px;
+    color: var(--accent-warm);
+    text-shadow: none;
   }
+
 
   .mobileBreak {
-    display: inline;
+    display: none;
   }
 
   .primaryBtn.heroBtn {

@@ -139,16 +139,18 @@ export default function LoftConversionsPage() {
 			<main>
 				{/* Hero */}
 				<section className={styles.hero}>
-					<Image
-						src="/media/projects/loft-conversion-merridge-aerial.jpg"
-						alt="Aerial view of the completed Merridge loft conversion: a new upper storey with cream cladding and a glass-balustraded balcony, set among fields and wooded hills in the Quantock Hills"
-						fill
-						priority
-						fetchPriority="high"
-						quality={88}
-						sizes="100vw"
-						className={styles.heroImage}
-					/>
+					<div className={styles.heroMedia}>
+						<Image
+							src="/media/projects/loft-conversion-merridge-aerial.jpg"
+							alt="Aerial view of the completed Merridge loft conversion: a new upper storey with cream cladding and a glass-balustraded balcony, set among fields and wooded hills in the Quantock Hills"
+							fill
+							priority
+							fetchPriority="high"
+							quality={88}
+							sizes="100vw"
+							className={styles.heroImage}
+						/>
+					</div>
 					<div className={styles.heroOverlay} />
 					<div className={styles.heroContent}>
 						{/* The <br> only takes effect on phones, for a balanced two-line title */}
