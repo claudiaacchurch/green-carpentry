@@ -20,12 +20,12 @@ const team = [
 	{
 		name: "Ross",
 		role: "Managing Director\nProject Manager",
-		image: "/media/team/ross-headshot.jpg",
+		image: "/media/team/ross-2026.jpg",
 	},
 	{
 		name: "Liam",
 		role: "Site Manager\nForeman",
-		image: "/media/team/liam-headshot.jpg",
+		image: "/media/team/liam-2026.jpg",
 	},
 	{
 		name: "Luigi",
@@ -45,7 +45,7 @@ const team = [
 	{
 		name: "Alfie",
 		role: "Carpenter",
-		image: "/media/team/alfie-headshot.jpg",
+		image: "/media/team/alfie-team.jpg",
 	},
 	{
 		name: "Charlie",
@@ -55,37 +55,37 @@ const team = [
 	{
 		name: "Tyler",
 		role: "Plasterer\nRenderer",
-		image: "/media/team/tyler-team.jpg",
+		image: "/media/team/tyler-2026.jpg",
 	},
 	{
 		name: "Joe",
 		role: "Bricklayer",
-		image: "/media/team/joey-headshot.jpg",
+		image: "/media/team/joey-team.jpg",
 	},
 	{
 		name: "Dan",
 		role: "Stonemason",
-		image: "/media/team/dan-headshot.jpg",
+		image: "/media/team/dan-team.jpg",
 	},
 	{
 		name: "Burt",
 		role: "Groundworker",
-		image: "/media/team/bert-headshot.jpg",
+		image: "/media/team/bert-team.jpg",
 	},
 	{
 		name: "Scott",
 		role: "Skilled Labourer",
-		image: "/media/team/scott-headshot.jpg",
+		image: "/media/team/scott-team.jpg",
 	},
 	{
 		name: "Keith",
 		role: "Architectural Designer",
-		image: "/media/team/keith-headshot.jpg",
+		image: "/media/team/keith-team.jpg",
 	},
 	{
 		name: "Fran",
 		role: "Architectural\nTechnologist",
-		image: "/media/team/fran-headshot.jpg",
+		image: "/media/team/fran-team.jpg",
 	},
 ];
 
