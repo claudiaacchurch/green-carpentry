@@ -64,22 +64,21 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <div className={styles.heroMedia}>
             <HeroMedia
               poster={project.image}
-              alt={project.title}
+              alt={project.imageAlt}
+              videoTitle={`${project.title} build video`}
               videoUrl={project.buildVideoEmbed}
               imageClassName={styles.heroImage}
               videoClassName={styles.heroVideo}
             />
           </div>
-          <div className={styles.heroOverlay} />
-          <div className={styles.heroContent}>
-            <span className={styles.heroEyebrow}>
-              {isOngoing ? "Ongoing project" : "Completed project"}
-            </span>
-            <h1 className={styles.heroTitle}>{project.title}</h1>
-          </div>
         </section>
 
+        {/* Title sits under the video so the footage stays clear and bright */}
         <div className={styles.backTop}>
+          <span className={styles.heroEyebrow}>
+            {isOngoing ? "Ongoing project" : "Completed project"}
+          </span>
+          <h1 className={styles.heroTitle}>{project.title}</h1>
           <Link
             href={isOngoing ? "/#ongoingProjects" : "/#projects"}
             className={styles.backLink}
@@ -109,6 +108,15 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <p key={i}>{para}</p>
               ))}
             </div>
+            {project.servicePage && (
+              <p className={styles.serviceLink}>
+                Find out more about our{" "}
+                <Link href={project.servicePage.href}>
+                  {project.servicePage.label}
+                </Link>
+                .
+              </p>
+            )}
           </div>
         </section>
 
