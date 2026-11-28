@@ -368,20 +368,20 @@ export default async function Home() {
 										style={{ objectFit: "contain" }}
 									/>
 								</a>
-								<a
-									href="https://wmironwork.co.uk/"
-									className={`${styles.partnerBarItem} ${styles.partnerBarItemWide}`}
-									target="_blank"
-									rel="noopener noreferrer"
-								>
-									<FadeImage
-										src="/media/partnerlogos/ironwork.jpg"
-										alt="Ironwork Ltd logo"
-										width={150}
-										height={50}
-										style={{ objectFit: "contain" }}
-									/>
-								</a>
+							<a
+								href="https://www.facebook.com/p/Taunton-Carpets-Beds-100057073675110/"
+								className={`${styles.partnerBarItem} ${styles.partnerBarItemWide} ${styles.partnerBarItemLongSign}`}
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								<FadeImage
+									src="/media/partnerlogos/taunton-carpets.jpg"
+									alt="Taunton Carpets & Beds logo"
+									width={150}
+									height={50}
+									style={{ objectFit: "contain" }}
+								/>
+							</a>
 								<a
 									href="https://www.jacklewiselectrics.co.uk/"
 									className={`${styles.partnerBarItem} ${styles.partnerBarItemSmall}`}
@@ -438,20 +438,20 @@ export default async function Home() {
 										style={{ objectFit: "contain" }}
 									/>
 								</a>
-							<a
-								href="https://www.facebook.com/p/Taunton-Carpets-Beds-100057073675110/"
-								className={`${styles.partnerBarItem} ${styles.partnerBarItemWide} ${styles.partnerBarItemTaunton}`}
-								target="_blank"
-								rel="noopener noreferrer"
-							>
-								<FadeImage
-									src="/media/partnerlogos/taunton-carpets.jpg"
-									alt="Taunton Carpets & Beds logo"
-									width={150}
-									height={50}
-									style={{ objectFit: "contain" }}
-								/>
-							</a>
+								<a
+									href="https://wmironwork.co.uk/"
+									className={`${styles.partnerBarItem} ${styles.partnerBarItemWide} ${styles.partnerBarItemLongSign}`}
+									target="_blank"
+									rel="noopener noreferrer"
+								>
+									<FadeImage
+										src="/media/partnerlogos/ironwork.jpg"
+										alt="Ironwork Ltd logo"
+										width={150}
+										height={50}
+										style={{ objectFit: "contain" }}
+									/>
+								</a>
 							</div>
 						</div>
 					</section>

@@ -1372,10 +1372,10 @@
 	padding-right: 8px;
 }
 
-/* Taunton Carpets: a long, thin sign, so let its tile run wider than the
-   others to match their visual weight */
-.partnerBarItem.partnerBarItemTaunton {
-	max-width: 175px;
+/* Long, thin sign logos (Taunton Carpets, Ironwork): a wider tile than the
+   others, the same size as each other */
+.partnerBarItem.partnerBarItemLongSign {
+	max-width: 150px;
 }
 
 .partnerBarItem.partnerBarItemWideSoft {
